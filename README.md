@@ -1,7 +1,7 @@
 ## Build ShopBot with Tool Calling
 
 
-## Step 1: Set up and run the app
+## How to Set up and run the app
 1. Create and activate a virtual environment, then install the packages:
 
    **Windows (PowerShell)**
